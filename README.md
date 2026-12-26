@@ -13,6 +13,12 @@ Dádiva Grants is an adapted fork of [SimpleGrants](https://github.com/supermodu
 
 ---
 
+## 🔬 Mechanism
+
+The funding rule being designed for Dádiva, with its guarantees proved in Lean and its known weak points, is in [`mecanismo/`](mecanismo/README.md) (in Portuguese). It is a specification: the platform does not implement it yet.
+
+---
+
 ## 💻 Technical Stack
 
 | Layer | Technologies |
